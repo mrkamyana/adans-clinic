@@ -351,8 +351,27 @@
       border-radius: 14px;
       padding: 26px;
       box-shadow: var(--shadow);
+      position: relative;
     }
-    .price-card.featured { border: 2px solid var(--primary); }
+    .price-card.featured {
+      border: 2px solid var(--primary);
+      background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+    }
+    .offer-ribbon {
+      display: inline-block;
+      background: #dc2626;
+      color: #fff;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .offer-ribbon.green {
+      background: var(--accent);
+    }
     .price-label {
       font-size: 0.82rem;
       font-weight: 800;
@@ -360,10 +379,38 @@
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
-    .price-amount {
-      font-size: 2.1rem;
-      font-weight: 800;
+    .price-compare {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
       margin: 8px 0 4px;
+    }
+    .price-old {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #94a3b8;
+      text-decoration: line-through;
+    }
+    .price-amount {
+      font-size: 2.15rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .save-tag {
+      display: inline-block;
+      background: #fef2f2;
+      color: #b91c1c;
+      border: 1px solid #fecaca;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .save-tag.green {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #a7f3d0;
     }
     .price-note { color: var(--muted); font-size: 0.9rem; margin-bottom: 16px; }
     .price-list { list-style: none; margin-bottom: 22px; }
@@ -607,34 +654,44 @@
 
     <section id="pricing">
       <div class="container">
-        <h2 class="section-title">Simple, Transparent Pricing</h2>
-        <p class="section-sub">One clear upfront setup fee with your first year license included.</p>
+        <h2 class="section-title">Limited-Time 50% OFF Bundle Offer</h2>
+        <p class="section-sub">Normally PKR 60,000 for installation &amp; Year 1 and PKR 30,000/year after. Lock in 50% off for life when you avail this bundle.</p>
         <div class="pricing-wrap">
           <div class="price-card featured">
-            <div class="price-label">First Year Complete Setup</div>
-            <div class="price-amount">PKR 30,000</div>
-            <div class="price-note">One-time installation + 1-year commercial license included</div>
+            <span class="offer-ribbon">50% OFF Bundle Offer</span>
+            <div class="price-label">First Year Complete Setup + License</div>
+            <div class="price-compare">
+              <span class="price-old">PKR 60,000</span>
+              <span class="price-amount">PKR 30,000</span>
+              <span class="save-tag">Save PKR 30,000</span>
+            </div>
+            <div class="price-note">One-time installation + 1-year commercial license key included</div>
             <ul class="price-list">
               <li>Full software installation &amp; Multi-PC Wi-Fi/LAN sync</li>
               <li>All modules: Rx, EMR, PHC Registers, Lab, Pharmacy, IPD &amp; Accounts</li>
               <li>OPD Token System &amp; A4 / 80mm thermal printing setup</li>
-              <li>12 months commercial license &amp; automatic daily local backups</li>
+              <li>12 months commercial license key &amp; automatic daily local backups</li>
             </ul>
-            <a class="btn btn-wa" href="https://wa.me/923414442225?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20the%20PKR%2030%2C000%20Full%20Clinic%20Software%20installation." target="_blank" rel="noopener">
-              Order Full Setup on WhatsApp
+            <a class="btn btn-wa" href="https://wa.me/923414442225?text=Assalam-o-Alaikum%2C%20I%20want%20to%20avail%20the%2050%25%20OFF%20Bundle%20Offer%20(PKR%2030%2C000%20setup%20%2B%201-year%20license%20%26%20PKR%2015%2C000%2Fyr%20lifetime)." target="_blank" rel="noopener">
+              Claim 50% OFF Bundle on WhatsApp
             </a>
           </div>
           <div class="price-card">
-            <div class="price-label">Annual Renewal (Year 2+)</div>
-            <div class="price-amount">PKR 15,000 / yr</div>
-            <div class="price-note">Continued license &amp; support after Year 1</div>
+            <span class="offer-ribbon green">Locked 50% OFF For Lifetime</span>
+            <div class="price-label">Annual Renewal (Year 2 Onwards)</div>
+            <div class="price-compare">
+              <span class="price-old">PKR 30,000 / yr</span>
+              <span class="price-amount">PKR 15,000 / yr</span>
+              <span class="save-tag green">Lifetime Rate</span>
+            </div>
+            <div class="price-note">Avail the bundle now &amp; lock PKR 15,000/year for life</div>
             <ul class="price-list">
-              <li>Full commercial license renewal for your clinic</li>
-              <li>Software updates &amp; PHC register enhancements</li>
-              <li>Ongoing WhatsApp &amp; remote technical support</li>
+              <li>Price-locked at PKR 15,000/year for lifetime (instead of PKR 30,000/yr)</li>
+              <li>Continued full commercial license renewal for your clinic</li>
+              <li>Software updates, PHC register improvements &amp; WhatsApp support</li>
               <li>Zero per-patient or monthly cloud subscription fees</li>
             </ul>
-            <a class="btn btn-outline" href="https://wa.me/923414442225?text=Assalam-o-Alaikum%2C%20I%20have%20a%20question%20about%20Adan%27s%20Clinic%20Management%20Software." target="_blank" rel="noopener">
+            <a class="btn btn-outline" href="https://wa.me/923414442225?text=Assalam-o-Alaikum%2C%20I%20have%20a%20question%20about%20the%2050%25%20OFF%20bundle%20offer%20for%20Adan%27s%20Clinic%20Management%20Software." target="_blank" rel="noopener">
               Ask a Question on WhatsApp
             </a>
           </div>
